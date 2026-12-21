@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://vaninavillagramoranphysio.com.py/sitemap.xml
+Sitemap: https://www.vaninavillagraneurofisio.com.py/sitemap.xml
